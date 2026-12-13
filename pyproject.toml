@@ -1,0 +1,72 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "fillsheet"
+version = "0.1.0"
+description = "Zero-dependency, 100% local trade journal & backtest tearsheet generator — turn broker or backtest CSVs into interactive offline HTML performance reports."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "zshi89" },
+]
+keywords = [
+    "trading",
+    "trade-journal",
+    "tearsheet",
+    "backtest",
+    "portfolio",
+    "finance",
+    "quant",
+    "taiwan-stock",
+    "twse",
+    "html-report",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+[project.urls]
+Homepage = "https://github.com/zshi89/fillsheet"
+Repository = "https://github.com/zshi89/fillsheet"
+Issues = "https://github.com/zshi89/fillsheet/issues"
+Changelog = "https://github.com/zshi89/fillsheet/blob/main/CHANGELOG.md"
+
+[project.scripts]
+fillsheet = "fillsheet.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/fillsheet"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["E501"]

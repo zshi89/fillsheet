@@ -1,0 +1,9 @@
+Trade #,Type,Signal,Date/Time,Price USD,Contracts,Profit USD,Profit %,Cum. Profit USD,Cum. Profit %
+1,Entry Long,MA Cross Up,2026-01-05 09:30,500.00,10,0,0,0,0
+1,Exit Long,MA Cross Down,2026-01-20 15:30,524.50,10,245.00,4.90,245.00,4.90
+2,Entry Long,MA Cross Up,2026-02-02 09:30,518.00,10,0,0,245.00,4.90
+2,Exit Long,Stop Loss,2026-02-11 14:00,506.00,10,-120.00,-2.32,125.00,2.50
+3,Entry Short,Breakdown,2026-03-03 10:00,512.00,10,0,0,125.00,2.50
+3,Exit Short,Target Hit,2026-03-18 15:00,489.00,10,230.00,4.49,355.00,7.10
+4,Entry Long,MA Cross Up,2026-04-06 09:30,495.00,10,0,0,355.00,7.10
+4,Exit Long,MA Cross Down,2026-05-04 15:30,531.00,10,360.00,7.27,715.00,14.30
